@@ -263,3 +263,31 @@ main { overflow-x: clip; }
 .socials { display: flex; flex-wrap: wrap; gap: 8px; }
 .socials > span { display: inline-flex; align-items: center; gap: 5px; padding: 5px 8px; border-radius: 999px; background: var(--panel); color: var(--ink); }
 .socials svg { width: 17px; height: 17px; }
+
+/* Brand lockup and editorial finish */
+.brand { gap: 0; color: var(--ink); font-size: clamp(13px, 1.65vw, 17px); letter-spacing: .025em; }
+.brand-light { color: var(--accent); font-weight: 700; margin-left: .24em; }
+.brand .mark {
+  display: inline-grid; place-items: center; flex: none;
+  width: 34px; height: 34px; margin-right: 9px; border-radius: 11px;
+  background: linear-gradient(145deg, #282057, #5935c7);
+  color: #fff; font-size: 21px; line-height: 1;
+}
+.header { border-bottom-color: #e1e4f1; }
+.hero h1, .wing-banner h1, .journal-banner h1 { text-wrap: balance; }
+.section h2 { text-wrap: balance; }
+.wing-nav a { border-color: #24245a13; }
+.wings article, .field-notes article { box-shadow: 0 1px 2px #2319430d; }
+.blog-article > p:not(.eyebrow) { line-height: 1.78; }
+.article-list h3 a { text-decoration-thickness: 1px; text-underline-offset: 5px; }
+.article-list h3 a:hover { text-decoration-line: underline; }
+.founder-panel { align-self: start; padding: clamp(22px, 4vw, 46px); background: var(--panel); border: 1px solid var(--line); border-radius: 24px; }
+.founder-panel h2 { margin-bottom: 15px; }
+.founder-panel > p:last-child { color: var(--muted); max-width: 34ch; margin-bottom: 0; }
+.roadmap { padding-left: 0; list-style: none; }
+.roadmap li { padding: 14px 0 14px 17px; border-bottom: 0; border-top: 1px solid var(--line); position: relative; }
+.roadmap li::before { content: ""; position: absolute; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); left: 0; top: 24px; }
+.roadmap-title { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 6px; margin-bottom: 4px; }
+.roadmap .roadmap-status { display: inline-block; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 2px 10px; background: var(--panel); }
+.roadmap .is-live { background: #e4f7e8; color: #235a36; }
+.roadmap .is-next { background: #eee7ff; color: #4d2ba7; }
